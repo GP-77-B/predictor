@@ -1,0 +1,69 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    color: white;
+    display:flex;
+    justify-content:center;
+    padding:40px;
+}
+
+.container {
+    width:500px;
+    background:rgba(255,255,255,0.05);
+    padding:30px;
+    border-radius:20px;
+}
+
+.subtitle {
+    text-align:center;
+    color:#cbd5f5;
+}
+
+input,select {
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:8px;
+    border:none;
+}
+
+button {
+    width:100%;
+    padding:12px;
+    background:#38bdf8;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+.hidden { display:none; }
+
+.card {
+    background:rgba(255,255,255,0.08);
+    padding:15px;
+    border-radius:12px;
+    margin-top:15px;
+}
+canvas {
+    margin-top: 20px;
+    background: rgba(0,0,0,0.25);
+    border-radius: 15px;
+    padding: 10px;
+
+    width: 100% !important;
+    max-width: 400px;
+    height: 400px !important;   /* 🔥 square shape */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Score colors */
+.green { color:#22c55e; }
+.yellow { color:#facc15; }
+.red { color:#ef4444; }
+
+#loading {
+    text-align:center;
+    margin-top:15px;
+}

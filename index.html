@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Health Predictor</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🧬 AI Health Predictor</h1>
+<p class="subtitle">Predict your biological age & improve your lifestyle</p>
+
+<form id="form">
+<input type="number" id="age" placeholder="Age (e.g. 25)" required>
+<input type="number" id="sleep" placeholder="Sleep Hours (6-8)" required>
+
+<select id="diet">
+<option value="poor">Poor</option>
+<option value="balanced">Balanced</option>
+<option value="excellent">Excellent</option>
+</select>
+
+<select id="activity">
+<option value="sedentary">Sedentary</option>
+<option value="light">Light</option>
+<option value="moderate">Moderate</option>
+<option value="high">High</option>
+</select>
+
+<input type="text" id="bp" placeholder="Blood Pressure (120/80)" required>
+
+<button type="submit">🚀 Analyze</button>
+</form>
+
+<div id="loading" class="hidden">🤖 AI analyzing your health...</div>
+
+<div id="resultBox" class="hidden">
+
+<div class="card">
+<h2>Health Score: <span id="score"></span></h2>
+<p id="scoreExplain"></p>
+</div>
+
+<div class="card">
+<p><b>Biological Age:</b> <span id="bioAge"></span></p>
+<p id="risks"></p>
+</div>
+
+<div class="card">
+<h3>Recommendations</h3>
+<ul id="recs"></ul>
+</div>
+
+<div class="card">
+<h3>Weekly Plan</h3>
+<ul id="plan"></ul>
+</div>
+
+<button onclick="downloadReport()">📄 Download Report</button>
+
+<canvas id="chart"></canvas>
+
+</div>
+</div>
+
+</body>
+</html>
